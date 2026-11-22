@@ -1,0 +1,154 @@
+{
+    "bin_results": [
+        {
+            "bin": 0,
+            "n": 5,
+            "fraud_rate": 0.0,
+            "rate_smooth": 0.2,
+            "rate_smooth_lo95": 0.1,
+            "rate_smooth_hi95": 0.25
+        },
+        {
+            "bin": 1,
+            "n": 5,
+            "fraud_rate": 0.8,
+            "rate_smooth": 0.5,
+            "rate_smooth_lo95": 0.3,
+            "rate_smooth_hi95": 0.7
+        },
+        {
+            "bin": 2,
+            "n": 5,
+            "fraud_rate": 0.4,
+            "rate_smooth": 0.45,
+            "rate_smooth_lo95": 0.2,
+            "rate_smooth_hi95": 0.7000000000000001
+        },
+        {
+            "bin": 3,
+            "n": 5,
+            "fraud_rate": 0.2,
+            "rate_smooth": 0.4,
+            "rate_smooth_lo95": 0.2,
+            "rate_smooth_hi95": 0.6499999999999999
+        },
+        {
+            "bin": 4,
+            "n": 5,
+            "fraud_rate": 0.8,
+            "rate_smooth": 0.55,
+            "rate_smooth_lo95": 0.35,
+            "rate_smooth_hi95": 0.75
+        },
+        {
+            "bin": 5,
+            "n": 5,
+            "fraud_rate": 0.4,
+            "rate_smooth": 0.55,
+            "rate_smooth_lo95": 0.3,
+            "rate_smooth_hi95": 0.8
+        },
+        {
+            "bin": 6,
+            "n": 5,
+            "fraud_rate": 0.6,
+            "rate_smooth": 0.55,
+            "rate_smooth_lo95": 0.25,
+            "rate_smooth_hi95": 0.8
+        },
+        {
+            "bin": 7,
+            "n": 5,
+            "fraud_rate": 0.6,
+            "rate_smooth": 0.6499999999999999,
+            "rate_smooth_lo95": 0.4,
+            "rate_smooth_hi95": 0.9
+        },
+        {
+            "bin": 8,
+            "n": 5,
+            "fraud_rate": 0.8,
+            "rate_smooth": 0.65,
+            "rate_smooth_lo95": 0.4,
+            "rate_smooth_hi95": 0.8500000000000001
+        },
+        {
+            "bin": 9,
+            "n": 5,
+            "fraud_rate": 0.4,
+            "rate_smooth": 0.5,
+            "rate_smooth_lo95": 0.2,
+            "rate_smooth_hi95": 0.8500000000000001
+        }
+    ],
+    "drift_results": [
+        {
+            "from_bin": 0,
+            "to_bin": 1,
+            "drift": 0.3,
+            "drift_lo95": 0.15,
+            "drift_hi95": 0.44999999999999996
+        },
+        {
+            "from_bin": 1,
+            "to_bin": 2,
+            "drift": -0.04999999999999999,
+            "drift_lo95": -0.20000000000000007,
+            "drift_hi95": 0.10000000000000009
+        },
+        {
+            "from_bin": 2,
+            "to_bin": 3,
+            "drift": -0.04999999999999999,
+            "drift_lo95": -0.20000000000000007,
+            "drift_hi95": 0.1499999999999999
+        },
+        {
+            "from_bin": 3,
+            "to_bin": 4,
+            "drift": 0.15000000000000002,
+            "drift_lo95": -0.050000000000000044,
+            "drift_hi95": 0.35
+        },
+        {
+            "from_bin": 4,
+            "to_bin": 5,
+            "drift": 0.0,
+            "drift_lo95": -0.20000000000000007,
+            "drift_hi95": 0.19999999999999996
+        },
+        {
+            "from_bin": 5,
+            "to_bin": 6,
+            "drift": 0.0,
+            "drift_lo95": -0.20000000000000007,
+            "drift_hi95": 0.2
+        },
+        {
+            "from_bin": 6,
+            "to_bin": 7,
+            "drift": 0.09999999999999987,
+            "drift_lo95": -0.10000000000000009,
+            "drift_hi95": 0.30000000000000004
+        },
+        {
+            "from_bin": 7,
+            "to_bin": 8,
+            "drift": 1.1102230246251565e-16,
+            "drift_lo95": -0.20000000000000007,
+            "drift_hi95": 0.20000000000000007
+        },
+        {
+            "from_bin": 8,
+            "to_bin": 9,
+            "drift": -0.15000000000000002,
+            "drift_lo95": -0.4000000000000001,
+            "drift_hi95": 0.10000000000000009
+        }
+    ],
+    "overall": {
+        "mean_drift": 0.03333333333333333,
+        "mean_drift_lo95": -0.005555555555555554,
+        "mean_drift_hi95": 0.07222222222222224
+    }
+}

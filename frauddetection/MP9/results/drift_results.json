@@ -1,0 +1,86 @@
+{
+    "deciles": [
+        {
+            "decile": 0,
+            "n": 5,
+            "fraud_rate": 0.0,
+            "rate_smooth": 0.2,
+            "rate_diff": -0.3
+        },
+        {
+            "decile": 1,
+            "n": 5,
+            "fraud_rate": 0.8,
+            "rate_smooth": 0.5,
+            "rate_diff": 0.05
+        },
+        {
+            "decile": 2,
+            "n": 5,
+            "fraud_rate": 0.4,
+            "rate_smooth": 0.45,
+            "rate_diff": 0.05
+        },
+        {
+            "decile": 3,
+            "n": 5,
+            "fraud_rate": 0.2,
+            "rate_smooth": 0.4,
+            "rate_diff": -0.15
+        },
+        {
+            "decile": 4,
+            "n": 5,
+            "fraud_rate": 0.8,
+            "rate_smooth": 0.55,
+            "rate_diff": 0.0
+        },
+        {
+            "decile": 5,
+            "n": 5,
+            "fraud_rate": 0.4,
+            "rate_smooth": 0.55,
+            "rate_diff": 0.0
+        },
+        {
+            "decile": 6,
+            "n": 5,
+            "fraud_rate": 0.6,
+            "rate_smooth": 0.55,
+            "rate_diff": -0.1
+        },
+        {
+            "decile": 7,
+            "n": 5,
+            "fraud_rate": 0.6,
+            "rate_smooth": 0.65,
+            "rate_diff": -0.0
+        },
+        {
+            "decile": 8,
+            "n": 5,
+            "fraud_rate": 0.8,
+            "rate_smooth": 0.65,
+            "rate_diff": 0.15
+        },
+        {
+            "decile": 9,
+            "n": 5,
+            "fraud_rate": 0.4,
+            "rate_smooth": 0.5,
+            "rate_diff": NaN
+        }
+    ],
+    "drift_per_step": [
+        0.3,
+        -0.05,
+        -0.05,
+        0.15,
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        -0.15
+    ],
+    "mean_drift": 0.03333
+}
