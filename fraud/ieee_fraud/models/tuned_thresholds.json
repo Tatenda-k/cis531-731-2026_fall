@@ -1,0 +1,10 @@
+{
+  "full_lr_unweighted": 0.19183348449427687,
+  "full_lr_weighted": 0.8743421802416202,
+  "full_xgb_baseline": 0.19120730459690094,
+  "full_xgb_imbalanced": 0.8041431307792664,
+  "whitelist_lr_unweighted": 0.14345569948689466,
+  "whitelist_lr_weighted": 0.8069779539509769,
+  "whitelist_xgb_baseline": 0.16993623971939087,
+  "whitelist_xgb_imbalanced": 0.7732724547386169
+}
